@@ -1,0 +1,13 @@
+{
+  "name": "near-rail-lab",
+  "version": "1.0.0",
+  "description": "Pick the lamp nearest a rail",
+  "main": "index.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/invariant": "7.5.1",
+    "@turf/meta": "7.5.1",
+    "@turf/point-to-line-distance": "7.5.1"
+  }
+}
